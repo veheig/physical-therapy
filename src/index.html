@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link href="./output.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet">
+
+    
+    <title>Document</title>
+  </head>
+  <body id="home" class="w-full ">
+    <div class="outer-div w-full z-0">
+      <div class="header sticky top-0">
+        
+        <div class="appointment-bar flex h-10 w-full bg-gray-300 justify-center items-center  border">Book an appointment today</div>
+        <div class="nav-bar flex flex-row justify-between items-center h-25 w-full sticky bg-transparent">
+          <div class="nav-left text-2xl pl-10">Sterling Care</div>
+          <div class="nav-right pr-16 w-80 flex justify-between items-center">
+            <div class="log-in text-xl cursor-pointer hover:text-gray-500">Log In</div>
+            <button class="border rounded-full text-2xl cursor-pointer w-35 h-10 hover:text-white hover:bg-black transition-colors" id="menu-btn">MENU</button>
+          </div>
+
+          
+        </div>
+
+        <div id="overlay" class="fixed hidden transition-opacity duration-300 inset-0 z-40  bg-white"></div>
+
+
+        <div id="sidebar" class=" z-50 fixed top-0 right-0 h-screen bg-gray-300 w-150 translate-x-full transition-transform duration-300">
+            <div class="flex justify-end w-full pr-15">
+              <span class="material-symbols-outlined cursor-pointer hover:scale-110" id="close-btn" style="font-size:50px"  >close</span>
+            </div>
+
+            <ul class="pl-15 pt-25 h-screen space-y-8">
+              <li><a href="/src/index.html" class="text-6xl hover:text-gray-600">Home</a></li>
+              <li><a href="../pages/about.html" class="text-6xl hover:text-gray-600">About Us</a></li>
+              <li><a href="../pages/therapies.html" class="text-6xl hover:text-gray-600">Our Therapies</a></li>
+              <li><a href="../pages/contact.html" class="text-6xl hover:text-gray-600">Contact Us</a></li>
+              <li><a href="../pages/bookings.html" class="text-6xl hover:text-gray-600">Book Online</a></li>
+            </ul>
+          </div>
+
+      </div>
+      <div class="introduction pb-15">
+        <h1 class="text-6xl flex justify-center items-center pb-5 font-semibold">Revolutionizing Physical Therapy</h1>
+        <h4 class="flex justify-center items-center text-center font-medium pb-8">
+          Welcome to Sterling Care, where we utilize cutting-edge techniques to
+          provide customized <br> care for sports injuries, post-operative
+          discomfort, and chronic ailments.
+        </h4>
+        
+        <button id="learn-btn" class="border rounded-full text-2xl w-55 h-12 flex justify-center items-center mx-auto bg-amber-50 hover:text-white hover:bg-black transition-colors">LEARN MORE</button>
+      
+        
+      </div>
+      <div class=" grid grid-cols-2 grid-rows-2 h-280">
+        <img class="w-full h-full object-cover" src="../images/88aac0_f0b23ff5a7074b1ca065fb9b92f4bdb8-mv2.jpg" />
+        <img class="w-full h-full object-cover" src="../images/88aac0_e1c9d44df094462c97ccde033da82ef1-mv2.png" />
+        <div id="about-us" class="approach flex justify-center items-center flex-col">
+          <div  class="approach-title flex justify-center items-center border-b">About Us</div>
+          <div class="approach-content ">
+            <h2 class="flex justify-center items-center text-xl font-semibold pb-10">Our Approach & Expertise</h2>
+            <h4 class="flex justify-center items-center ">
+              At Sterling Care, we are a premier physical therapy clinic <br> dedicated
+              to optimizing your recovery journey. Our expert <br> therapists
+              specialize in Graston and myofascial release <br> techniques to tailor
+              treatment programs that address your <br> individual needs and
+              accelerate your path to wellness.
+            </h4>
+          </div>
+        </div>
+        <img class="w-full h-full object-cover" src="../images/88aac0_ab9a6ca651ba4ff49522ecaac5ca5e0d-mv2.png"/>
+      </div>
+      <div class="client-reviews">
+        <div class="client-reviews-heading flex justify-center items-center h-50 w-full bg-gray-200 flex-col ">
+          <h2 class="text-4xl font-medium pb-3">Our Happy Clients</h2>
+          <h4>
+            We attribute our reputation to the lasting relationships we've
+            developed throughout the years.
+          </h4>
+        </div>
+        <div class="grid grid-cols-2 grid-rows-3 h-315">
+        <img src="../images/88aac0_7a02a40ded694894b7ebc2c91f6e5e9e-mv2.jpg" />
+        <div class="flex flex-col justify-center items-center bg-amber-50">
+          <h4 >
+            "I've been struggling with back pain for years, and after just a <br> few
+            sessions here, I feel better than I have in a long time. The <br> team is
+            professional, kind, and truly invested in my recovery!" 
+          </h4>
+          <h4>Sarah M.</h4>
+        </div>
+        <div class="flex flex-col justify-center items-center bg-amber-50">
+          <h4  >
+            "After my knee surgery, I was worried about getting back to <br> running.
+            Thanks to the expert guidance and personalized <br> exercises, I'm not
+            only back on my feet but stronger than before!" 
+          </h4>
+          <h4>James R.</h4>
+        </div>
+        <img src="../images/11062b_491aa8f6f29045ca864b25609981e7cc-mv2.jpeg" />
+        
+        <img src="../images/206a08e75a8344d5913223751591944b.jpg" />
+        <div class="flex flex-col justify-center items-center bg-amber-50">
+          <h4 >
+            "The care and attention I received were outstanding. The <br> therapists
+            took the time to understand my needs and <br> created a plan that worked
+            wonders. Highly recommend!" 
+          </h4>
+          <h4>Linda T.</h4>
+        </div>
+        </div>
+      </div>
+      <div class="services grid grid-cols-2 grid-rows-1 min-h-300">
+        <div class="services-left bg-amber-50 ">
+          <div class="pt-20 pl-10">
+          <div class="service-title text-4xl font-semibold pb-5">Services</div>
+          <div class="title-content-service pb-10">
+            Our clinic helps patients recover from injuries, manage <br> 
+            chronic pain, and heal after surgery. We focus on restoring <br>
+            mobility, reducing discomfort, and preventing future issues <br> through
+            personalized treatment plans, targeted exercises, <br> and expert care.
+            Whether you're an athlete, dealing with <br> long-term pain, or
+            recovering from surgery, we're here to <br> support your journey to
+            better movement and a healthier life.
+          </div>
+          <button id="book-now" class="w-50 h-12 text-2xl font-normal rounded-full border hover:text-white hover:bg-black transition-colors">BOOK NOW</button>
+          </div>
+        </div>
+        <div class="services-right pt-20 pl-15 gap-8 flex flex-col"> 
+          <div class="service-one border-b w-fit">
+            <img src="../images/image (8).svg" class="h-22 pb-10" />
+            <h3 class="text-2xl pb-4 font-normal">Post-Operative Therapy</h3>
+            <h4 class="text-xl pb-10 ">
+              Our post-operative therapy program is designed to <br> support a safe
+              and effective recovery after surgery. We <br> provide personalized
+              rehabilitation plans to restore <br> strength, flexibility, and
+              function, helping you regain <br> mobility and independence.
+            </h4>
+          </div>
+          <div class="service-two border-b w-fit">
+            <img src="../images/image (9).svg"  class="h-22 pb-10"  />
+            <h3 class="text-2xl pb-4 font-normal">Sports Injury Rehabilitation</h3>
+            <h4 class="text-xl pb-10 ">
+              Our sports injury rehabilitation program is designed to <br> help
+              athletes recover quickly and safely from injuries <br> such as sprains,
+              strains, tendonitis, and fractures. <br> Through a combination of
+              targeted exercises, manual <br> therapy, and advanced recovery
+              techniques, we focus <br> on restoring strength, flexibility, and
+              mobility to get you <br> back in the game. 
+            </h4>
+          </div>
+          <div class="service-three w-fit">
+            <img src="../images/image (10).svg"  class="h-22 pb-10"  />
+            <h3 class="text-2xl pb-4 font-normal">Chronic Pain Management</h3>
+            <h4 class="text-xl pb-10 ">
+              Our specialized chronic pain management program <br>
+               focuses on reducing persistent pain through a <br> 
+               combination of therapeutic exercises, manual therapy, <br> 
+               and advanced pain relief techniques. We help patients <br> 
+               manage conditions such as arthritis, fibromyalgia, and <br> 
+               back pain with personalized treatment plans to improve <br> 
+               mobility and enhance quality of life.
+          </div>
+        </div>
+      </div>
+      <div class="contact pl-14 pr-14 pt-40 pb-20 flex h-300 w-full justify-center bg-white">
+        <div class="grid grid-cols-2 grid-rows-1 min-h-100">
+        <img class="w-full h-full object-cover" src="../images/11062b_b8ba80d2e6ea43b3a9e6c1f9b4d3dd57-mv2.jpg">
+        <div class="contact-details flex flex-col justify-center items-center gap-14 bg-amber-100 h-full pt-20 pb-20">
+          <div class="w-full pl-25 pr-25  h-full">
+          <h2 class="text-4xl font-bold flex justify-start pb-12">Contact Us Today!</h2>
+          <div class="flex flex-col gap-3  justify-start h-full">
+            <label for="first-name" class="pb-5">First name</label>
+            <input type="text" id="first-name" class=" border-b focus:outline-none">
+            <p id="firstname-error" class="text-red-600 text-xs"></p>
+            <label for="second-name" class="pb-5">Second name</label>
+            <input type="text" id="second-name" class=" border-b focus:outline-none">
+            <p id="secondname-error" class="text-red-600 text-xs"></p>
+            <label for="email" class="pb-5">E-mail</label>
+            <input type="text" id="email" class=" border-b focus:outline-none">
+            <p id="email-error" class="text-red-600 text-xs"></p>
+            <label for="phone" class="pb-5">Phone</label>
+            <input type="text" id="phone" class=" border-b focus:outline-none">
+            <label for="message" class="pb-20">Message</label>
+            <input type="text" id="message" class=" border-b focus:outline-none">
+          </div>
+          </div>
+          <button id="submit-btn" class="w-103 h-15 border rounded-full hover:text-white hover:bg-black transition-colors">SUBMIT</button>
+          
+        </div>
+        </div> 
+      </div>
+      <div class="TandC bg-amber-50 h-120 grid grid-cols-2 grid-rows-1 pt-15 pb-15 pl-15 pr-15">
+        <div class="left-TandC flex flex-col justify-start w-fit">
+          <div class="flex flex-col">
+          <h2 class="text-5xl font-medium pb-8">STERLING CARE</h2>
+          <label for="email" class="pb-5">E-mail</label>
+          <input type="text" id="email" class="border-b">
+          <div class="flex flex-row pt-6 pb-6">
+          <input type="checkbox" id="checkbox" class="w-fit ">
+          <label for="checkbox" class="pl-3">Yes, subscribe me to your newsletter.</label>
+          </div>
+        
+        </div>
+          <button class="border  w-100 rounded-full text-xl font-normal  h-12 flex items-center justify-center hover:text-white hover:bg-black transition-colors">SUBSCRIBE</button>
+          </div>
+        <div class="right-TandC flex pl-20 gap-70">
+          <div >
+            <h4>123-456-7890</h4>
+            <h4 class="pb-5">info@mysite.com</h4>
+            <h4>500 Terry Francine St.</h4>
+            <h4>San Francisco, CA 94158</h4>
+          </div>
+          <div class="flex flex-col">
+            <a href="" class="underline">Terms & Conditions</a>
+            <a href="" class="underline">Privacy Policy</a>
+            <a href="" class="underline">Refund Policy</a>
+            <a href="" class="underline">Accessibility Statement
+
+ </a>
+          </div>
+          
+        </div>
+      </div>
+    </div>
+  
+  </body>
+  <script src="../src/script.js"></script>
+</html>

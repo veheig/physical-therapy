@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link href="../src/output.css" rel="stylesheet" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined"
+      rel="stylesheet"
+    />
+
+    <title>Document</title>
+  </head>
+  <body id="home" class="w-full">
+    <div class="outer-div w-full z-0">
+      <div class="header sticky top-0">
+        <div
+          class="appointment-bar flex h-10 w-full bg-gray-300 justify-center items-center border"
+        >
+          Book an appointment today
+        </div>
+        <div
+          class="nav-bar flex flex-row justify-between items-center h-25 w-full sticky bg-transparent"
+        >
+          <div class="nav-left text-2xl pl-10">Sterling Care</div>
+          <div class="nav-right pr-16 w-80 flex justify-between items-center">
+            <div class="log-in text-xl cursor-pointer hover:text-gray-500">
+              Log In
+            </div>
+            <button
+              class="border rounded-full text-2xl cursor-pointer w-35 h-10 hover:text-white hover:bg-black transition-colors"
+              id="menu-btn"
+            >
+              MENU
+            </button>
+          </div>
+        </div>
+
+        <div
+          id="overlay"
+          class="fixed hidden transition-opacity duration-300 inset-0 z-40 bg-white"
+        ></div>
+
+        <div
+          id="sidebar"
+          class="z-50 fixed top-0 right-0 h-screen bg-gray-300 w-150 translate-x-full transition-transform duration-300"
+        >
+          <div class="flex justify-end w-full pr-15">
+            <span
+              class="material-symbols-outlined cursor-pointer hover:scale-110"
+              id="close-btn"
+              style="font-size: 50px"
+              >close</span
+            >
+          </div>
+
+          <ul class="pl-15 pt-25 h-screen space-y-8">
+            <li>
+              <a href="../src/index.html" class="text-6xl hover:text-gray-600"
+                >Home</a
+              >
+            </li>
+            <li>
+              <a href="../pages/about.html" class="text-6xl hover:text-gray-600"
+                >About Us</a
+              >
+            </li>
+            <li>
+              <a
+                href="../pages/therapies.html"
+                class="text-6xl hover:text-gray-600"
+                >Our Therapies</a
+              >
+            </li>
+            <li>
+              <a
+                href="../pages/contact.html"
+                class="text-6xl hover:text-gray-600"
+                >Contact Us</a
+              >
+            </li>
+            <li>
+              <a
+                href="../pages/bookings.html"
+                class="text-6xl hover:text-gray-600"
+                >Book Online</a
+              >
+            </li>
+          </ul>
+        </div>
+      </div>
+      <h2 class="text-7xl font-semibold flex justify-center items-center pb-10">
+        Our Services
+      </h2>
+      <div
+        class="grid-cols-3 grid pl-5 pr-5 pb-10 pt-5 gap-8"
+        id="product-container"
+      ></div>
+      <div
+        class="TandC bg-amber-50 h-120 grid grid-cols-2 grid-rows-1 pt-15 pb-15 pl-15 pr-15"
+      >
+        <div class="left-TandC flex flex-col justify-start w-fit">
+          <div class="flex flex-col">
+            <h2 class="text-5xl font-medium pb-8">STERLING CARE</h2>
+            <label for="email" class="pb-5">E-mail</label>
+            <input type="text" id="email" class="border-b" />
+            <div class="flex flex-row pt-6 pb-6">
+              <input type="checkbox" id="checkbox" class="w-fit" />
+              <label for="checkbox" class="pl-3"
+                >Yes, subscribe me to your newsletter.</label
+              >
+            </div>
+          </div>
+          <button
+            class="border w-100 rounded-full text-xl font-normal h-12 flex items-center justify-center hover:text-white hover:bg-black transition-colors"
+          >
+            SUBSCRIBE
+          </button>
+        </div>
+        <div class="right-TandC flex pl-20 gap-70">
+          <div>
+            <h4>123-456-7890</h4>
+            <h4 class="pb-5">info@mysite.com</h4>
+            <h4>500 Terry Francine St.</h4>
+            <h4>San Francisco, CA 94158</h4>
+          </div>
+          <div class="flex flex-col">
+            <a href="" class="underline">Terms & Conditions</a>
+            <a href="" class="underline">Privacy Policy</a>
+            <a href="" class="underline">Refund Policy</a>
+            <a href="" class="underline">Accessibility Statement </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </body>
+  <script src="../script/booking.js"></script>
+</html>
